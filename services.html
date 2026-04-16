@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services - GlitchDev</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="site">
+  <h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">GlitchDev services - Software agency services offered</h2>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo"><a href="index.html" style="text-decoration:none;color:inherit">glitch<span>.</span>dev</a></div>
+    <ul class="nav-links">
+      <li><a href="services.html">Services</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="process.html">Process</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <a class="nav-cta" href="index.html#contact">Get a quote →</a>
+    <button class="theme-toggle" onclick="document.body.classList.toggle('light-mode');this.classList.toggle('active');localStorage.setItem('theme',document.body.classList.contains('light-mode')?'light':'dark')" aria-label="Toggle theme">
+      <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+    <div class="hamburger" onclick="this.classList.toggle('active');document.querySelector('.nav-mobile').classList.toggle('active')">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+  <div class="nav-mobile">
+    <a href="services.html">Services</a>
+    <a href="work.html">Work</a>
+    <a href="process.html">Process</a>
+    <a href="about.html">About</a>
+    <a class="nav-cta" href="index.html#contact">Get a quote →</a>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="section-label">What we do</div>
+    <h1 class="page-title">Our services</h1>
+    <p class="page-sub">End-to-end digital solutions built for the African market and beyond.</p>
+  </div>
+
+  <!-- SERVICES LIST -->
+  <div class="services-list">
+    <div class="service-detail">
+      <svg class="service-detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      <div class="service-detail-content">
+        <h3>Basic Business Website</h3>
+        <p>Professional website for your business with essential features to establish your online presence.</p>
+        <div class="service-features">
+          <div>5 pages</div>
+          <div>Contact form</div>
+          <div>Responsive design</div>
+          <div>Basic SEO</div>
+          <div>1 month support</div>
+        </div>
+      </div>
+      <div class="service-detail-price">
+        <div class="price-range">KES 25K – 60K</div>
+        <div class="price-duration">2-4 weeks</div>
+      </div>
+    </div>
+
+    <div class="service-detail">
+      <svg class="service-detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      <div class="service-detail-content">
+        <h3>E-commerce Platform</h3>
+        <p>Online store with product catalog, shopping cart, and M-Pesa payment integration for Kenyan businesses.</p>
+        <div class="service-features">
+          <div>Product catalog</div>
+          <div>M-Pesa checkout</div>
+          <div>Admin panel</div>
+          <div>Order management</div>
+          <div>Analytics dashboard</div>
+        </div>
+      </div>
+      <div class="service-detail-price">
+        <div class="price-range">KES 120K – 400K</div>
+        <div class="price-duration">4-8 weeks</div>
+      </div>
+    </div>
+
+    <div class="service-detail">
+      <svg class="service-detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="12" y1="2" x2="12" y2="22"/></svg>
+      <div class="service-detail-content">
+        <h3>Custom Web Application</h3>
+        <p>Tailored web solutions with user roles, database, API integrations, and interactive dashboards.</p>
+        <div class="service-features">
+          <div>User roles & permissions</div>
+          <div>Custom database</div>
+          <div>API integrations</div>
+          <div>Admin dashboard</div>
+          <div>Reporting tools</div>
+        </div>
+      </div>
+      <div class="service-detail-price">
+        <div class="price-range">KES 250K – 1.2M</div>
+        <div class="price-duration">6-16 weeks</div>
+      </div>
+    </div>
+
+    <div class="service-detail">
+      <svg class="service-detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12" y2="18"/></svg>
+      <div class="service-detail-content">
+        <h3>Mobile App (Android)</h3>
+        <p>Native Android application with core features and M-Pesa integration for Kenyan market.</p>
+        <div class="service-features">
+          <div>Native Android app</div>
+          <div>M-Pesa integration</div>
+          <div>Push notifications</div>
+          <div>Real-time sync</div>
+          <div>Google Play submission</div>
+        </div>
+      </div>
+      <div class="service-detail-price">
+        <div class="price-range">KES 350K – 900K</div>
+        <div class="price-duration">8-16 weeks</div>
+      </div>
+    </div>
+
+    <div class="service-detail">
+      <svg class="service-detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><line x1="16" y1="21" x2="16" y2="7"/><line x1="6" y1="21" x2="6" y2="7"/><path d="M12 7V3"/><path d="M9 3h6"/></svg>
+      <div class="service-detail-content">
+        <h3>Enterprise System</h3>
+        <p>Comprehensive ERP, Payroll, or HRM system with multi-module integrations for large organizations.</p>
+        <div class="service-features">
+          <div>ERP modules</div>
+          <div>Payroll management</div>
+          <div>HRM features</div>
+          <div>Multi-user access</div>
+          <div>Custom integrations</div>
+        </div>
+      </div>
+      <div class="service-detail-price">
+        <div class="price-range">KES 1M – 5M+</div>
+        <div class="price-duration">3-6 months</div>
+      </div>
+    </div>
+
+    <div class="service-detail">
+      <svg class="service-detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><path d="M6 10h.01"/><path d="M10 10h.01"/></svg>
+      <div class="service-detail-content">
+        <h3>POS System</h3>
+        <p>Point of Sale solution with inventory management, sales tracking, and reporting for retail businesses.</p>
+        <div class="service-features">
+          <div>Sales processing</div>
+          <div>Inventory management</div>
+          <div>Product catalog</div>
+          <div>Sales reports</div>
+          <div>Multi-device sync</div>
+        </div>
+      </div>
+      <div class="service-detail-price">
+        <div class="price-range">KES 80K – 200K</div>
+        <div class="price-duration">2-4 weeks</div>
+      </div>
+    </div>
+
+    <div class="service-detail">
+      <svg class="service-detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="12" y1="8" x2="12" y2="14"/><line x1="9" y1="11" x2="15" y2="11"/></svg>
+      <div class="service-detail-content">
+        <h3>Custom System</h3>
+        <p>Bespoke software for specific industries - Schools, Hospitals, Garages, and more.</p>
+        <div class="service-features">
+          <div>School Management</div>
+          <div>Hospital/Clinic</div>
+          <div>Garage/Workshop</div>
+          <div>Custom workflows</div>
+          <div>Industry-specific</div>
+        </div>
+      </div>
+      <div class="service-detail-price">
+        <div class="price-range">KES 150K – 800K</div>
+        <div class="price-duration">4-12 weeks</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRICING TIERS -->
+  <div class="pricing-section">
+    <div class="section-divider">
+      <div class="section-label">Investment</div>
+      <div class="section-title">Pricing tiers</div>
+      <div class="section-sub">Simple, transparent pricing. No hidden costs.</div>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="pricing-name">Starter</div>
+        <div class="pricing-price">KES 100K<span>-250K</span></div>
+        <div class="pricing-desc">Small business website or simple app</div>
+        <ul class="pricing-features">
+          <li>Up to 5 pages</li>
+          <li>Basic UI design</li>
+          <li>Contact forms</li>
+          <li>Mobile responsive</li>
+          <li>2 revisions</li>
+        </ul>
+        <a class="pricing-cta" href="index.html#contact">Get started</a>
+      </div>
+      <div class="pricing-card featured">
+        <div class="pricing-badge">Most Popular</div>
+        <div class="pricing-name">Growth</div>
+        <div class="pricing-price">KES 250K<span>-500K</span></div>
+        <div class="pricing-desc">Web app or mobile app</div>
+        <ul class="pricing-features">
+          <li>Up to 15 screens</li>
+          <li>Custom UI/UX</li>
+          <li>CMS integration</li>
+          <li>API connections</li>
+          <li>4 revisions</li>
+          <li>1 month support</li>
+        </ul>
+        <a class="pricing-cta" href="index.html#contact">Get started</a>
+      </div>
+      <div class="pricing-card">
+        <div class="pricing-name">Enterprise</div>
+        <div class="pricing-price">KES 500K<span>+</span></div>
+        <div class="pricing-desc">Full custom software</div>
+        <ul class="pricing-features">
+          <li>Unlimited pages</li>
+          <li>Full design system</li>
+          <li>Custom development</li>
+          <li>Third-party integrations</li>
+          <li>Unlimited revisions</li>
+          <li>6 months support</li>
+        </ul>
+        <a class="pricing-cta" href="index.html#contact">Get started</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- INCLUDED -->
+  <div class="included-section">
+    <div class="section-divider">
+      <div class="section-title">What's included</div>
+    </div>
+    <div class="included-grid">
+      <div class="included-item">
+        <svg class="included-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <div>Source code ownership</div>
+      </div>
+      <div class="included-item">
+        <svg class="included-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <div>Design files (Figma)</div>
+      </div>
+      <div class="included-item">
+        <svg class="included-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <div>1 month free support</div>
+      </div>
+      <div class="included-item">
+        <svg class="included-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <div>Documentation</div>
+      </div>
+      <div class="included-item">
+        <svg class="included-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <div>Deployment assistance</div>
+      </div>
+      <div class="included-item">
+        <svg class="included-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <div>3-month warranty</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-section">
+    <div class="cta-text">
+      <h2>Ready to start<br>your project?</h2>
+      <p>Let's talk. Free discovery call, no strings attached.</p>
+    </div>
+    <a class="cta-btn" href="index.html#contact">Book a free call →</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">
+      <div class="logo" style="margin-bottom:8px">glitch<span>.</span>dev</div>
+      <div class="footer-tagline">Software agency · Nairobi, Kenya<br>Building products that matter.</div>
+      <div class="footer-email">hello@glitchdev.co.ke</div>
+    </div>
+    <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html">All Services</a></li><li>Web Development</li><li>App Development</li><li>UI/UX Design</li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="work.html">Our work</a></li><li><a href="process.html">Process</a></li></ul></div>
+    <div class="footer-col"><h4>Connect</h4><ul><li>LinkedIn</li><li>Twitter/X</li><li>Instagram</li><li>WhatsApp</li></ul></div>
+  </footer>
+  <div class="footer-bottom">
+    <span>© 2025 GlitchDev. All rights reserved.</span>
+    <span>Privacy policy · Terms</span>
+  </div>
+</div>
+
+<script>document.querySelectorAll('.nav-mobile a').forEach(a=>a.addEventListener('click',()=>{document.querySelector('.hamburger').classList.remove('active');document.querySelector('.nav-mobile').classList.remove('active')}));
+if(localStorage.getItem('theme')==='light'){document.body.classList.add('light-mode');document.querySelector('.theme-toggle').classList.add('active')}</script>
+</body></html>

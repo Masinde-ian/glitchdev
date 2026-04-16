@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Work - GlitchDev</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="site">
+  <h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">GlitchDev portfolio - Our work and case studies</h2>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo"><a href="index.html" style="text-decoration:none;color:inherit">glitch<span>.</span>dev</a></div>
+    <ul class="nav-links">
+      <li><a href="services.html">Services</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="process.html">Process</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <a class="nav-cta" href="index.html#contact">Get a quote →</a>
+    <button class="theme-toggle" onclick="document.body.classList.toggle('light-mode');this.classList.toggle('active');localStorage.setItem('theme',document.body.classList.contains('light-mode')?'light':'dark')" aria-label="Toggle theme">
+      <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+    <div class="hamburger" onclick="this.classList.toggle('active');document.querySelector('.nav-mobile').classList.toggle('active')">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+  <div class="nav-mobile">
+    <a href="services.html">Services</a>
+    <a href="work.html">Work</a>
+    <a href="process.html">Process</a>
+    <a href="about.html">About</a>
+    <a class="nav-cta" href="index.html#contact">Get a quote →</a>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="section-label">Portfolio</div>
+    <h1 class="page-title">Our work</h1>
+    <p class="page-sub">Projects we've built for clients across Kenya and beyond.</p>
+  </div>
+
+  <!-- FILTER -->
+  <div class="work-filter">
+    <button class="filter-btn active">All</button>
+    <button class="filter-btn">Web</button>
+    <button class="filter-btn">App</button>
+    <button class="filter-btn">UI/UX</button>
+    <button class="filter-btn">E-commerce</button>
+  </div>
+
+  <!-- PROJECTS GRID -->
+  <div class="projects-grid">
+    <div class="project-card">
+      <div class="project-image" style="background:var(--gray2)"></div>
+      <div class="project-content">
+        <div class="project-tags">
+          <span>Web</span>
+          <span>E-commerce</span>
+        </div>
+        <h3>FarmLink Kenya</h3>
+        <p>E-commerce platform connecting smallholder farmers to urban markets. Features M-Pesa integration, real-time tracking, and inventory management.</p>
+        <div class="project-link">View case study →</div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image" style="background:var(--gray2)"></div>
+      <div class="project-content">
+        <div class="project-tags">
+          <span>App</span>
+          <span>FinTech</span>
+        </div>
+        <h3>Sasa Finance</h3>
+        <p>Mobile wallet app for informal savings groups ( chamas ). Peer-to-peer payments, loans, and savings tracking.</p>
+        <div class="project-link">View case study →</div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image" style="background:var(--gray2)"></div>
+      <div class="project-content">
+        <div class="project-tags">
+          <span>Web</span>
+          <span>SaaS</span>
+        </div>
+        <h3>HR Platform</h3>
+        <p>Employee management system for mid-sized companies. leave tracking, payroll integration, and performance reviews.</p>
+        <div class="project-link">View case study →</div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image" style="background:var(--gray2)"></div>
+      <div class="project-content">
+        <div class="project-tags">
+          <span>App</span>
+          <span>HealthTech</span>
+        </div>
+        <h3>MediConnect</h3>
+        <p>Telehealth platform connecting patients with doctors. Video consultations, prescriptions, and appointment booking.</p>
+        <div class="project-link">View case study →</div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image" style="background:var(--gray2)"></div>
+      <div class="project-content">
+        <div class="project-tags">
+          <span>UI/UX</span>
+        </div>
+        <h3>Bank App Redesign</h3>
+        <p>Complete UX overhaul for a Kenyan bank's mobile app. 40% increase in daily active users.</p>
+        <div class="project-link">View case study →</div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image" style="background:var(--gray2)"></div>
+      <div class="project-content">
+        <div class="project-tags">
+          <span>Web</span>
+          <span>Real Estate</span>
+        </div>
+        <h3>Property Finder</h3>
+        <p>Property listing platform with map search, filters, and agent listings. Virtual tours included.</p>
+        <div class="project-link">View case study →</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="work-stats">
+    <div class="work-stat">
+      <div class="stat-num">50<span>+</span></div>
+      <div class="stat-label">Projects delivered</div>
+    </div>
+    <div class="work-stat">
+      <div class="stat-num">12</div>
+      <div class="stat-label">Industries served</div>
+    </div>
+    <div class="work-stat">
+      <div class="stat-num">98<span>%</span></div>
+      <div class="stat-label">Client satisfaction</div>
+    </div>
+    <div class="work-stat">
+      <div class="stat-num">6</div>
+      <div class="stat-label">Years experience</div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-section">
+    <div class="cta-text">
+      <h2>Want to see<br>more details?</h2>
+      <p>Check out our case studies or get in touch.</p>
+    </div>
+    <a class="cta-btn" href="index.html#contact">Get in touch →</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">
+      <div class="logo" style="margin-bottom:8px">glitch<span>.</span>dev</div>
+      <div class="footer-tagline">Software agency · Nairobi, Kenya<br>Building products that matter.</div>
+      <div class="footer-email">hello@glitchdev.co.ke</div>
+    </div>
+    <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html">All Services</a></li><li>Web Development</li><li>App Development</li><li>UI/UX Design</li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="work.html">Our work</a></li><li><a href="process.html">Process</a></li></ul></div>
+    <div class="footer-col"><h4>Connect</h4><ul><li>LinkedIn</li><li>Twitter/X</li><li>Instagram</li><li>WhatsApp</li></ul></div>
+  </footer>
+  <div class="footer-bottom">
+    <span>© 2025 GlitchDev. All rights reserved.</span>
+    <span>Privacy policy · Terms</span>
+  </div>
+</div>
+
+<script>document.querySelectorAll('.nav-mobile a').forEach(a=>a.addEventListener('click',()=>{document.querySelector('.hamburger').classList.remove('active');document.querySelector('.nav-mobile').classList.remove('active')}));
+if(localStorage.getItem('theme')==='light'){document.body.classList.add('light-mode');document.querySelector('.theme-toggle').classList.add('active')}</script>
+</body></html>

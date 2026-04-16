@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlitchDev - Software Agency Nairobi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="site">
+  <h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">GlitchDev software agency website layout mockup for glitchdev.co.ke</h2>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo"><a href="index.html" style="text-decoration:none;color:inherit">glitch<span>.</span>dev</a></div>
+    <ul class="nav-links">
+      <li><a href="services.html">Services</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="process.html">Process</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <a class="nav-cta" href="#contact">Get a quote →</a>
+    <button class="theme-toggle" onclick="document.body.classList.toggle('light-mode');this.classList.toggle('active');localStorage.setItem('theme',document.body.classList.contains('light-mode')?'light':'dark')" aria-label="Toggle theme">
+      <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+    <div class="hamburger" onclick="this.classList.toggle('active');document.querySelector('.nav-mobile').classList.toggle('active')">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+  <div class="nav-mobile">
+    <a href="services.html">Services</a>
+    <a href="work.html">Work</a>
+    <a href="process.html">Process</a>
+    <a href="about.html">About</a>
+    <a class="nav-cta" href="#contact">Get a quote →</a>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-left">
+      <div class="hero-badge"><div class="dot"></div>Nairobi, Kenya · Est. 2024</div>
+      <h1>We build<br><em>software</em><br>that scales.</h1>
+      <p>From MVPs to enterprise platforms — GlitchDev turns your vision into polished digital products with speed, strategy, and zero fluff.</p>
+      <div class="btn-row">
+        <a class="btn-primary" href="#contact">Start a project</a>
+        <a class="btn-ghost" href="work.html">View work ↗</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="terminal-dot-row"><div class="tdot" style="background:#ff5f57"></div><div class="tdot" style="background:#febc2e"></div><div class="tdot" style="background:#28c840"></div></div>
+      <div class="code-line">// GlitchDev · build pipeline</div>
+      <div class="code-line hi">const project = await glitch.init({</div>
+      <div class="code-line hi2">&nbsp;&nbsp;type: "web_app",</div>
+      <div class="code-line hi3">&nbsp;&nbsp;timeline: "6 weeks",</div>
+      <div class="code-line hi2">&nbsp;&nbsp;stack: ["React","Node","AI"],</div>
+      <div class="code-line hi">});</div>
+      <div class="code-line" style="margin-top:8px">→ Deploying to production...</div>
+      <div class="code-line hi" style="margin-top:4px">✓ Live at your-startup.co.ke</div>
+      <div class="metric-pill">
+        <div class="mp-item"><div class="mp-num">50+</div><span class="mp-label">Projects</span></div>
+        <div class="mp-item"><div class="mp-num"><svg style="width:14px;height:14px;vertical-align:middle" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>4.9</div><span class="mp-label">Rating</span></div>
+        <div class="mp-item"><div class="mp-num">KE</div><span class="mp-label">Based</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="stat"><div class="stat-num">50<span>+</span></div><div class="stat-label">Projects delivered</div></div>
+    <div class="stat"><div class="stat-num">3<span>yrs</span></div><div class="stat-label">In the industry</div></div>
+    <div class="stat"><div class="stat-num">98<span>%</span></div><div class="stat-label">Client satisfaction</div></div>
+    <div class="stat"><div class="stat-num">8</div><div class="stat-label">Core services</div></div>
+  </div>
+
+  <!-- SERVICES -->
+  <div class="section-divider" style="padding-top:60px">
+    <div class="section-label">What we do</div>
+    <div class="section-title">Our services</div>
+    <div class="section-sub">End-to-end digital solutions built for the African market and beyond.</div>
+  </div>
+  <div class="services-grid">
+    <div class="service-card"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12" y2="18"/></svg><div class="service-name">App Development</div><div class="service-desc">Native & cross-platform mobile apps for iOS and Android, built for scale.</div><span class="service-tag">Flutter · React Native</span></div>
+    <div class="service-card"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><div class="service-name">Web Development</div><div class="service-desc">Fast, responsive websites and web apps that convert visitors into customers.</div><span class="service-tag">React · Next.js</span></div>
+    <div class="service-card"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><div class="service-name">Custom Software</div><div class="service-desc">Bespoke systems tailored to your business workflows and operational needs.</div><span class="service-tag">ERP · CRM · SaaS</span></div>
+    <div class="service-card"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg><div class="service-name">UI/UX Design</div><div class="service-desc">Beautiful, intuitive interfaces grounded in user research and conversion design.</div><span class="service-tag">Figma · Prototyping</span></div>
+    <div class="service-card"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><circle cx="15.5" cy="8.5" r="1.5"/><circle cx="8.5" cy="15.5" r="1.5"/><circle cx="15.5" cy="15.5" r="1.5"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg><div class="service-name">AI & Data Analytics</div><div class="service-desc">Integrate AI into your product and turn your data into actionable intelligence.</div><span class="service-tag">ML · Dashboards</span></div>
+    <div class="service-card"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.3 6-3c.71-.84.7-2.13-.09-2.91c-.79-.44-1.51-.79-2.09-1.09"/><path d="M14 14c1.26-1.26 5-2 5-2s-.3 3.74-3 6c-.84.71-2.13.7-2.91.09"/><path d="M15 9c1.26 1.26 2 5 2 5s3.74-.3 6-3c.71-.84.7-2.13-.09-2.91"/><path d="M9 5c1.26 1.26 2 5 2 5s3.74-.3 6-3c.71-.84.7-2.13-.09-2.91"/><path d="M12 2v22"/></svg><div class="service-name">MVP Development</div><div class="service-desc">Get to market in weeks. We build lean MVPs to validate your idea fast.</div><span class="service-tag">6–8 weeks</span></div>
+    <div class="service-card"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><path d="M2 20h20"/></svg><div class="service-name">Digital Marketing</div><div class="service-desc">SEO, social media, paid ads and content — growth strategies that deliver ROI.</div><span class="service-tag">SEO · SEM · Social</span></div>
+    <div class="service-card"><svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><line x1="16" y1="21" x2="16" y2="7"/><line x1="6" y1="21" x2="6" y2="7"/><path d="M12 7V3"/><path d="M9 3h6"/></svg><div class="service-name">ICT Consultancy</div><div class="service-desc">Strategic technology advice for businesses modernizing their digital infrastructure.</div><span class="service-tag">Strategy · Audit</span></div>
+  </div>
+
+  <!-- PROCESS -->
+  <div class="process-section">
+    <div class="section-label">How it works</div>
+    <div class="section-title">Our process</div>
+    <div class="section-sub">Simple, transparent, and built around your timeline.</div>
+    <div class="process-steps">
+      <div class="step"><div class="step-num">01</div><div class="step-name">Discovery</div><div class="step-desc">We understand your goals, users, and constraints.</div></div>
+      <div class="step"><div class="step-num">02</div><div class="step-name">Strategy</div><div class="step-desc">Roadmap, tech stack, and timeline scoped clearly.</div></div>
+      <div class="step"><div class="step-num">03</div><div class="step-name">Design</div><div class="step-desc">Wireframes → UI mockups → your approval.</div></div>
+      <div class="step"><div class="step-num">04</div><div class="step-name">Build</div><div class="step-desc">Agile sprints with weekly progress updates.</div></div>
+      <div class="step"><div class="step-num">05</div><div class="step-name">Launch</div><div class="step-desc">Deploy, test, iterate. Ongoing support available.</div></div>
+    </div>
+  </div>
+
+  <!-- WHY US -->
+  <div class="section-divider" style="padding-top:60px">
+    <div class="section-label">Why GlitchDev</div>
+    <div class="section-title">Built different</div>
+    <div class="section-sub">What separates us from the rest of the market.</div>
+  </div>
+  <div class="why-grid">
+    <div class="why-card accent-card"><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><div class="why-title" style="color:#7ee8a2">Kenya-first perspective</div><div class="why-text light">We understand the local market, M-Pesa integrations, connectivity constraints, and what Kenyan users actually need.</div></div>
+    <div class="why-card"><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><div class="why-title">Fast turnaround</div><div class="why-text">MVPs in 6–8 weeks. No bloated timelines, no disappearing agencies.</div></div>
+    <div class="why-card"><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg><div class="why-title">Transparent pricing</div><div class="why-text">Fixed-scope quotes with no hidden costs. You always know what you're paying for.</div></div>
+    <div class="why-card"><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.15.08a2.4 2.4 0 0 1-.91 1.21L9 9v3a2 2 0 0 1 .55 1.27l.08.15a2.4 2.4 0 0 0 1.21.91l.08.08a2.4 2.4 0 0 0 1.21.91l.15.08a2.4 2.4 0 0 0 1.27.55H17a2 2 0 0 1 1.21.91l.08.15a5.4 5.4 0 0 0 7.65 0l.15-.08a2.4 2.4 0 0 1 .91-1.21L21 15v-3a2 2 0 0 1-.55-1.27l-.08-.15a2.4 2.4 0 0 0-1.21-.91l-.08-.08a2.4 2.4 0 0 0-1.21-.91l-.15-.08a2.4 2.4 0 0 0-1.27-.55H9a2 2 0 0 0-1.21.91l-.08.15a5.4 5.4 0 0 0-.08 7.65z"/></svg><div class="why-title">Full ownership</div><div class="why-text">You own everything — code, design assets, and IP. No lock-in, ever.</div></div>
+  </div>
+
+  <!-- TESTIMONIAL -->
+  <div class="testimonial-section" style="padding-top:60px">
+    <div class="stars"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+    <div class="testi-quote">"GlitchDev turned our idea into a working product in under 2 months. The team was communicative, the design was stunning, and the code is solid."</div>
+    <div class="testi-author">
+      <div class="testi-avatar">AK</div>
+      <div><div class="testi-name">Amina Kariuki</div><div class="testi-role">Founder, FarmLink Kenya</div></div>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="section-divider" id="contact">
+    <div class="section-label">Get in touch</div>
+    <div class="section-title">Let's work together</div>
+    <div class="section-sub">Tell us about your project and we'll get back to you within 24 hours.</div>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-form">
+      <form>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="service">Service</label>
+          <select id="service" name="service">
+            <option value="">Select a service</option>
+            <option value="web">Web Development</option>
+            <option value="app">App Development</option>
+            <option value="uiux">UI/UX Design</option>
+            <option value="ai">AI & Analytics</option>
+            <option value="mvp">MVP Development</option>
+            <option value="marketing">Digital Marketing</option>
+            <option value="consultancy">ICT Consultancy</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="budget">Budget (KES)</label>
+          <select id="budget" name="budget">
+            <option value="">Select a budget range</option>
+            <option value="under100k">Under 100K</option>
+            <option value="100k-250k">100K - 250K</option>
+            <option value="250k-500k">250K - 500K</option>
+            <option value="500k-1m">500K - 1M</option>
+            <option value="over1m">Over 1M</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Project Details</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us about your project, goals, and timeline..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;cursor:pointer;border:none;font-family:inherit">Send message</button>
+      </form>
+    </div>
+    <div class="contact-info">
+      <div class="contact-card">
+        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <div class="contact-label">Email</div>
+        <div class="contact-value">hello@glitchdev.co.ke</div>
+      </div>
+      <div class="contact-card">
+        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <div class="contact-label">WhatsApp</div>
+        <div class="contact-value">+254 792 238 421</div>
+      </div>
+      <div class="contact-card">
+        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div class="contact-label">Office</div>
+        <div class="contact-value">Nairobi, Kenya</div>
+      </div>
+      <div class="contact-card">
+        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <div class="contact-label">Hours</div>
+        <div class="contact-value">Mon - Fri: 9AM - 6PM</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-section">
+    <div class="cta-text">
+      <h2>Ready to build<br>something great?</h2>
+      <p>Let's talk. Free discovery call, no strings attached.</p>
+    </div>
+    <a class="cta-btn" href="#contact">Book a free call →</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">
+      <div class="logo" style="margin-bottom:8px">glitch<span>.</span>dev</div>
+      <div class="footer-tagline">Software agency · Nairobi, Kenya<br>Building products that matter.</div>
+      <div class="footer-email">hello@glitchdev.co.ke</div>
+    </div>
+    <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html">All Services</a></li><li>Web Development</li><li>App Development</li><li>UI/UX Design</li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="work.html">Our work</a></li><li><a href="process.html">Process</a></li></ul></div>
+    <div class="footer-col"><h4>Connect</h4><ul><li>LinkedIn</li><li>Twitter/X</li><li>Instagram</li><li>WhatsApp</li></ul></div>
+  </footer>
+  <div class="footer-bottom">
+    <span>© 2025 GlitchDev. All rights reserved.</span>
+    <span>Privacy policy · Terms</span>
+  </div>
+</div>
+
+<script>document.querySelectorAll('.nav-mobile a').forEach(a=>a.addEventListener('click',()=>{document.querySelector('.hamburger').classList.remove('active');document.querySelector('.nav-mobile').classList.remove('active')}));
+if(localStorage.getItem('theme')==='light'){document.body.classList.add('light-mode');document.querySelector('.theme-toggle').classList.add('active')}</script>
+</body></html>
