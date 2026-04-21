@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlitchDev - LinkedIn Banner</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'DM Sans', sans-serif; background: #0a0a0a; }
+    
+    /* LinkedIn Banner - 1584x396 */
+    .banner { width: 1584px; height: 396px; background: #0a0a0a; position: relative; overflow: hidden; }
+    .grid { position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0.04; background-image: linear-gradient(#00e87a 1px, transparent 1px), linear-gradient(90deg, #00e87a 1px, transparent 1px); background-size: 40px 40px; }
+    .content { position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; align-items: center; padding: 60px 80px; }
+    
+    .left { flex: 1; display: flex; flex-direction: column; }
+    .logo { font-family: 'Syne', sans-serif; font-size: 40px; font-weight: 800; color: #f5f3ee; letter-spacing: -0.5px; margin-bottom: 20px; }
+    .logo span { color: #00e87a; }
+    h1 { font-family: 'Syne', sans-serif; font-size: 48px; font-weight: 800; color: #f5f3ee; line-height: 1.1; margin-bottom: 16px; }
+    h1 span { color: #00e87a; }
+    .tagline { font-size: 18px; color: #888; }
+    
+    .center { display: flex; flex-direction: column; gap: 12px; margin-left: 80px; }
+    .service { font-size: 13px; color: #555; text-transform: uppercase; letter-spacing: 0.1em; display: flex; align-items: center; gap: 10px; }
+    .service::before { content: ''; width: 6px; height: 6px; background: #00e87a; border-radius: 50%; }
+    
+    .right { display: flex; flex-direction: column; gap: 24px; align-items: center; padding-left: 80px; border-left: 1px solid #222; margin-left: 80px; }
+    .stat { text-align: center; }
+    .stat-num { font-family: 'Syne', sans-serif; font-size: 36px; font-weight: 800; color: #00e87a; }
+    .stat-label { font-size: 11px; color: #666; text-transform: uppercase; letter-spacing: 0.1em; margin-top: 4px; }
+    
+    .bottom { position: absolute; bottom: 30px; left: 80px; display: flex; align-items: center; gap: 24px; }
+    .contact { font-size: 13px; color: #666; display: flex; align-items: center; gap: 8px; }
+    
+    .website { position: absolute; bottom: 30px; right: 80px; font-size: 14px; color: #00e87a; font-weight: 500; }
+    
+    .dot { width: 8px; height: 8px; background: #00e87a; border-radius: 50%; animation: pulse 2s infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <div class="grid"></div>
+    <div class="content">
+      <div class="left">
+        <div class="logo">glitch<span>.</span>dev</div>
+        <h1>We build <span>software</span><br>that scales.</h1>
+        <div class="tagline">End-to-end digital solutions for your business</div>
+      </div>
+      <div class="center">
+        <div class="service">Web Development</div>
+        <div class="service">App Development</div>
+        <div class="service">Custom Software</div>
+        <div class="service">UI/UX Design</div>
+        <div class="service">AI & Data Analytics</div>
+        <div class="service">MVP Development</div>
+        <div class="service">Digital Marketing</div>
+        <div class="service">ICT Consultancy</div>
+      </div>
+      <div class="right">
+        <div class="stat">
+          <div class="stat-num">50+</div>
+          <div class="stat-label">Projects</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">98%</div>
+          <div class="stat-label">Satisfaction</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">5+yrs</div>
+          <div class="stat-label">Experience</div>
+        </div>
+      </div>
+    </div>
+    <div class="bottom">
+      <div class="dot"></div>
+      <span class="contact">hello@glitchdev.com</span>
+      <span class="contact">·</span>
+      <span class="contact">+1 (555) 123-4567</span>
+    </div>
+    <div class="website">glitch.dev →</div>
+  </div>
+</body>
+</html>

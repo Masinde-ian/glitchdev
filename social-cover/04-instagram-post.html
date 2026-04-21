@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlitchDev - Instagram</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'DM Sans', sans-serif; background: #0a0a0a; }
+    
+    /* Instagram Post - 1080x1080 */
+    .post { width: 1080px; height: 1080px; background: #0a0a0a; position: relative; overflow: hidden; }
+    .grid { position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0.03; background-image: linear-gradient(#00e87a 1px, transparent 1px), linear-gradient(90deg, #00e87a 1px, transparent 1px); background-size: 50px 50px; }
+    .content { position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 80px; }
+    
+    .logo { font-family: 'Syne', sans-serif; font-size: 48px; font-weight: 800; color: #f5f3ee; letter-spacing: -0.5px; margin-bottom: 48px; }
+    .logo span { color: #00e87a; }
+    
+    h1 { font-family: 'Syne', sans-serif; font-size: 88px; font-weight: 800; color: #f5f3ee; line-height: 1.1; margin-bottom: 32px; }
+    h1 span { color: #00e87a; }
+    
+    .tagline { font-size: 28px; color: #888; max-width: 700px; margin-bottom: 56px; }
+    
+    .services { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px 48px; max-width: 700px; }
+    .service { font-size: 18px; color: #555; text-transform: uppercase; letter-spacing: 0.1em; }
+    
+    .bottom { position: absolute; bottom: 48px; display: flex; align-items: center; gap: 12px; }
+    .dot { width: 10px; height: 10px; background: #00e87a; border-radius: 50%; animation: pulse 2s infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .website { font-size: 20px; color: #00e87a; font-weight: 500; }
+  </style>
+</head>
+<body>
+  <div class="post">
+    <div class="grid"></div>
+    <div class="content">
+      <div class="logo">glitch<span>.</span>dev</div>
+      <h1>We build <span>software</span><br>that scales.</h1>
+      <div class="tagline">End-to-end digital solutions for your business</div>
+      <div class="services">
+        <div class="service">Web</div>
+        <div class="service">App</div>
+        <div class="service">Software</div>
+        <div class="service">UI/UX</div>
+        <div class="service">AI</div>
+        <div class="service">MVP</div>
+        <div class="service">Marketing</div>
+        <div class="service">ICT</div>
+      </div>
+    </div>
+    <div class="bottom"><div class="dot"></div><span class="website">glitch.dev</span></div>
+  </div>
+</body>
+</html>
